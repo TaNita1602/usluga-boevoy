@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Студия красоты София - маникюр, брови и ресницы в Таганроге</title>
+<meta name="description" content="Маникюр, брови и ресницы в Таганроге. Услуги, цены, запись по телефону или в WhatsApp. Тестовые данные для домашнего задания курса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#faf6f1; --ivory-2:#f3ece4; --rose:#c98a8e; --rose-soft:#e9c9cb;
+    --rose-pale:#f4e3e3; --cocoa:#3d2c2e; --cocoa-soft:#7a6366; --gold:#b08d57;
+    --serif:"Cormorant",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+    --r:22px; --shadow:0 24px 60px -24px rgba(61,44,46,.25);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--ivory);color:var(--cocoa);line-height:1.6;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  /* шапка */
+  .bar{position:absolute;inset:0 0 auto 0;z-index:20;padding:26px 0}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .logo{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.04em;text-decoration:none}
+  .logo span{color:var(--rose)}
+  .bar__phone{font-weight:600;font-size:15px;text-decoration:none;border:1px solid rgba(61,44,46,.18);padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(6px);transition:.25s}
+  .bar__phone:hover{border-color:var(--rose);color:var(--rose)}
+
+  /* hero */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden;
+    background:
+      radial-gradient(52rem 30rem at 88% -6%, var(--rose-pale), transparent 60%),
+      radial-gradient(40rem 26rem at -10% 110%, #efe2d4, transparent 60%),
+      linear-gradient(180deg,var(--ivory) 0%,var(--ivory-2) 100%)}
+  .petals{position:absolute;inset:0;pointer-events:none}
+  .petal{position:absolute;top:-8vh;display:block;border-radius:62% 38% 55% 45%/55% 48% 52% 45%;opacity:.75;
+    animation:fall linear infinite}
+  @keyframes fall{
+    0%{transform:translate3d(0,-10vh,0) rotate(0deg)}
+    25%{transform:translate3d(3vw,22vh,0) rotate(95deg)}
+    50%{transform:translate3d(-2vw,52vh,0) rotate(190deg)}
+    75%{transform:translate3d(2.5vw,80vh,0) rotate(280deg)}
+    100%{transform:translate3d(-1vw,112vh,0) rotate(360deg)}
+  }
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero .wrap>div{min-width:0}
+  .hero__kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cocoa-soft)}
+  .hero__kicker::before{content:"";width:34px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,6.4vw,84px);line-height:1.04;margin:22px 0 20px;text-wrap:balance}
+  h1 em{font-style:italic;color:var(--rose)}
+  .hero__sub{font-size:18px;color:var(--cocoa-soft);max-width:44ch;text-wrap:pretty}
+  .hero__cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0;
+    padding:18px 34px;border-radius:999px;background:var(--cocoa);color:#faf1ec;box-shadow:var(--shadow);transition:.3s}
+  .btn:hover{background:var(--rose);transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--cocoa);border:1px solid rgba(61,44,46,.25);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--rose);color:var(--rose);background:rgba(201,138,142,.06)}
+  .hero__note{margin-top:26px;font-size:14px;color:var(--cocoa-soft);display:flex;gap:10px;align-items:center}
+  .hero__note svg{flex:none}
+
+  /* hero-карточка с фото */
+  .hero-card{position:relative;border-radius:32px;overflow:hidden;border:1px solid rgba(176,141,87,.25);
+    box-shadow:var(--shadow);animation:floaty 7s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .hero-card img{width:100%;height:100%;min-height:440px;object-fit:cover;display:block}
+  .hero-card .tag{position:absolute;top:20px;left:20px;background:rgba(250,246,241,.92);color:var(--cocoa);
+    font-size:13px;font-weight:700;letter-spacing:.04em;padding:10px 18px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(61,44,46,.35)}
+  .hero-card .tag b{color:var(--rose)}
+
+  /* живые цифры */
+  .stats{padding:0 0 96px}
+  .stats__row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  .stats__row b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(38px,4.5vw,58px);line-height:1;color:var(--cocoa)}
+  .stats__row b::after{content:"";display:block;width:36px;height:2px;background:var(--gold);margin:12px auto 0}
+  .stats__row span{display:block;margin-top:12px;font-size:14px;color:var(--cocoa-soft)}
+
+  /* блок атмосферы с фото */
+  .atm .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .atm__photo{position:relative}
+  .atm__photo img{border-radius:32px;box-shadow:var(--shadow)}
+  .atm__photo::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(176,141,87,.4);border-radius:36px;z-index:-1}
+  .atm h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.8vw,48px);line-height:1.12;margin-top:14px}
+  .atm h2 em{font-style:italic;color:var(--rose)}
+  .atm .kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .atm p{margin-top:16px;color:var(--cocoa-soft)}
+  .atm ul{list-style:none;display:grid;gap:12px;margin-top:24px}
+  .atm li{display:flex;gap:12px;font-size:15.5px}
+  .atm li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--rose-pale);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c98a8e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 13l4 4 10-10'/%3E%3C/svg%3E");
+    background-size:12px;background-position:center;background-repeat:no-repeat}
+
+  /* бегущая строка */
+  .marquee{background:var(--cocoa);color:#efe2dd;padding:16px 0;overflow:hidden;white-space:nowrap}
+  .marquee div{display:inline-block;animation:mq 26s linear infinite;font-family:var(--serif);font-size:20px;letter-spacing:.06em}
+  .marquee span{margin:0 26px}
+  @keyframes mq{to{transform:translateX(-50%)}}
+
+  /* секции */
+  section{padding:96px 0}
+  .sec-head{max-width:640px;margin-bottom:54px}
+  .sec-head .kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,52px);line-height:1.1;margin-top:14px}
+  .sec-head p{margin-top:14px;color:var(--cocoa-soft)}
+
+  /* услуги */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:#fff;border:1px solid rgba(61,44,46,.08);border-radius:var(--r);padding:32px 28px;transition:.35s;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:auto -30% -55% -30%;height:70%;border-radius:50%;background:var(--rose-pale);opacity:0;transition:.35s}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .card:hover::before{opacity:1}
+  .card>*{position:relative}
+  .card .ico{width:54px;height:54px;border-radius:16px;background:var(--rose-pale);display:grid;place-items:center;margin-bottom:20px;color:var(--rose)}
+  .card h3{font-family:var(--serif);font-size:26px;font-weight:600;margin-bottom:10px}
+  .card p{font-size:14.5px;color:var(--cocoa-soft)}
+  .card .price{margin-top:18px;font-weight:700;font-size:17px}
+  .card .price small{display:block;font-weight:500;color:var(--cocoa-soft);font-size:13px}
+
+  /* цены */
+  .prices{background:linear-gradient(180deg,var(--ivory) 0,var(--rose-pale) 100%)}
+  .plist{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;max-width:860px}
+  .pline{display:flex;align-items:baseline;gap:12px;padding:16px 4px;border-bottom:1px dashed rgba(61,44,46,.2);font-size:16px}
+  .pline i{font-style:normal;color:var(--cocoa-soft);font-size:14px}
+  .pline b{margin-left:auto;font-family:var(--serif);font-size:22px;white-space:nowrap}
+
+  /* форма */
+  .lead{background:var(--cocoa);color:#f4e9e4;border-radius:36px;padding:64px 56px;position:relative;overflow:hidden}
+  .lead::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(201,138,142,.35),transparent 65%);top:-260px;right:-160px}
+  .lead .wrap-all{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .lead h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.6vw,48px);line-height:1.12}
+  .lead h2 em{font-style:italic;color:var(--rose-soft)}
+  .lead p{margin-top:16px;color:rgba(244,233,228,.75);max-width:40ch}
+  .form{display:grid;gap:14px}
+  .form input,.form select{font-family:var(--sans);font-size:15px;padding:16px 20px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#f4e9e4;outline:0;transition:.25s;width:100%}
+  .form input::placeholder{color:rgba(244,233,228,.5)}
+  .form input:focus,.form select:focus{border-color:var(--rose);background:rgba(255,255,255,.12)}
+  .form select option{color:var(--cocoa)}
+  .form .btn{justify-content:center;background:var(--rose)}
+  .form .btn:hover{background:var(--rose-soft);color:var(--cocoa)}
+  .lead-ghost{color:#f4e9e4;border-color:rgba(255,255,255,.35)}
+  .lead-ghost:hover{color:#fff;border-color:var(--rose-soft);background:rgba(255,255,255,.08)}
+  .form__ok{display:none;background:rgba(201,138,142,.15);border:1px solid var(--rose);border-radius:14px;padding:16px 20px;font-size:15px}
+  .form.sent .form__ok{display:block}
+
+  /* контакты / подвал */
+  footer{padding:80px 0 40px}
+  .foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;align-items:start}
+  .foot .logo{font-size:34px}
+  .foot h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .foot a{text-decoration:none}
+  .foot a:hover{color:var(--rose)}
+  .foot p,.foot li{font-size:15px;color:var(--cocoa-soft)}
+  .foot ul{list-style:none;display:grid;gap:8px}
+  .copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(61,44,46,.12);font-size:13px;color:var(--cocoa-soft);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* появление при прокрутке */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    h1{font-size:clamp(32px,8vw,44px)}
+    .hero__sub,.hero__note{max-width:100%;overflow-wrap:anywhere}
+    .hero .wrap{grid-template-columns:1fr;gap:40px}
+    .cards{grid-template-columns:1fr}
+    .plist{grid-template-columns:1fr}
+    .lead .wrap-all{grid-template-columns:1fr}
+    .lead{padding:44px 26px;border-radius:26px}
+    .foot{grid-template-columns:1fr;gap:28px}
+    .bar__phone{display:none}
+    section{padding:64px 0}
+    .stats{padding:0 0 64px}
+    .stats__row{grid-template-columns:repeat(2,1fr);gap:28px}
+    .atm .wrap{grid-template-columns:1fr;gap:36px}
+    .hero-card img{min-height:340px}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top">София<span>.</span></a>
+    <a class="bar__phone" href="tel:+70005550304">+7 000 555-03-04</a>
+  </div>
+</header>
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+<div class="hero" id="top">
+  <div class="petals" aria-hidden="true">
+    <i class="petal" style="left:6%;width:26px;height:34px;background:#e9c9cb;animation-duration:13s;animation-delay:0s"></i>
+    <i class="petal" style="left:16%;width:16px;height:21px;background:#c98a8e;animation-duration:17s;animation-delay:3s;opacity:.5"></i>
+    <i class="petal" style="left:30%;width:20px;height:26px;background:#b08d57;animation-duration:15s;animation-delay:6s;opacity:.4"></i>
+    <i class="petal" style="left:48%;width:14px;height:18px;background:#e9c9cb;animation-duration:12s;animation-delay:1.5s"></i>
+    <i class="petal" style="left:62%;width:24px;height:31px;background:#c98a8e;animation-duration:18s;animation-delay:8s;opacity:.45"></i>
+    <i class="petal" style="left:74%;width:18px;height:23px;background:#e9c9cb;animation-duration:14s;animation-delay:4.5s"></i>
+    <i class="petal" style="left:86%;width:28px;height:36px;background:#b08d57;animation-duration:16s;animation-delay:2s;opacity:.35"></i>
+    <i class="petal" style="left:94%;width:15px;height:19px;background:#c98a8e;animation-duration:19s;animation-delay:10s;opacity:.5"></i>
+  </div>
+  <div class="wrap">
+    <div>
+      <span class="hero__kicker">Студия красоты в Таганроге</span>
+      <h1>Красота, к которой<br>хочется <em>возвращаться</em></h1>
+      <p class="hero__sub">Маникюр, брови и ресницы<br>в одном месте.<br>Работаем в Таганроге.<br>Принимаем по записи.</p>
+      <div class="hero__cta">
+        <a class="btn" href="https://wa.me/70005550304?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F.">Записаться в WhatsApp
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn ghost" href="#prices">Смотреть цены</a>
+      </div>
+      <p class="hero__note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b08d57" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        Отвечаем с 9:00 до 21:00.<br>Адрес: ул. Мирная, 8.
+      </p>
+    </div>
+    <div class="hero-card">
+      <img src="assets/studio.webp" alt="Интерьер студии красоты «София»: мягкий свет, розовое кресло, розы на маникюрном столе" loading="eager">
+      <span class="tag">Первый визит <b>-15%</b></span>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>маникюр</span><span>·</span><span>брови</span><span>·</span><span>ресницы</span><span>·</span><span>уход за кожей</span><span>·</span><span>стерильность</span><span>·</span><span>уютная атмосфера</span><span>·</span>
+  <span>маникюр</span><span>·</span><span>брови</span><span>·</span><span>ресницы</span><span>·</span><span>уход за кожей</span><span>·</span><span>стерильность</span><span>·</span><span>уютная атмосфера</span><span>·</span>
+</div></div>
+
+<!-- ЖИВЫЕ ЦИФРЫ -->
+<section class="stats">
+  <div class="wrap stats__row">
+    <div class="reveal"><b>6</b><span>лет опыта мастеров</span></div>
+    <div class="reveal"><b>1 200+</b><span>довольных клиентов</span></div>
+    <div class="reveal"><b>4.9</b><span>средняя оценка</span></div>
+    <div class="reveal"><b>15 мин</b><span>среднее время ответа</span></div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Услуги</span>
+      <h2>Три причины зайти к нам</h2>
+      <p>Каждая услуга - это внимание к деталям: от выбора материалов до финального штриха.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21c-4-3.5-7-6.8-7-10.2C5 7.4 7.4 5 10.3 5c1.1 0 2.2.4 3 .9.8-.5 1.9-.9 3-.9 2.9 0 5.7 2.4 5.7 5.8 0 3.4-3 6.7-7 10.2Z"/></svg></div>
+        <h3>Маникюр</h3>
+        <p>Аппаратный и комбинированный маникюр, покрытие гель-лаком, укрепление ногтей. Только качественные материалы.</p>
+        <p class="price">от 1 800 ₽ <small>~1,5 часа</small></p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Брови</h3>
+        <p>Архитектура бровей, окрашивание краской и хной, долговременная укладка. Форма подчеркнёт именно ваши черты.</p>
+        <p class="price">от 1 500 ₽ <small>~1 час</small></p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <h3>Ресницы</h3>
+        <p>Классика, объём 2D-3D, ламинирование. Гипоаллергенные материалы и эффект, который держится неделями.</p>
+        <p class="price">от 2 000 ₽ <small>~2 часа</small></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- АТМОСФЕРА -->
+<section class="atm">
+  <div class="wrap">
+    <div class="atm__photo reveal">
+      <img src="assets/manicure.webp" alt="Деликатный маникюр в нюдовых тонах" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="kicker">Атмосфера</span>
+      <h2>Всё продумано <em>до мелочей</em></h2>
+      <p>Мы верим: красота начинается с ощущения, что о тебе позаботились. Поэтому в студии всё устроено так, чтобы час у мастера пролетел как отдых.</p>
+      <ul>
+        <li>Только стерильные инструменты и одноразовые пилки</li>
+        <li>Гипоаллергенные материалы премиум-класса</li>
+        <li>Чай, кофе и уютное кресло в ожидании</li>
+        <li>Напомним о записи за день до визита</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section class="prices" id="prices">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Цены</span>
+      <h2>Прозрачный прайс</h2>
+      <p>Цена на сайте - та, что в студии. Никаких сюрпризов на кассе.</p>
+    </div>
+    <div class="plist reveal">
+      <div class="pline">Маникюр с покрытием <i>гель-лак, укрепление</i> <b>1 800 ₽</b></div>
+      <div class="pline">Наращивание ресниц <i>классика / 2D</i> <b>2 200 ₽</b></div>
+      <div class="pline">Коррекция и окрашивание бровей <i>краска или хна</i> <b>1 500 ₽</b></div>
+      <div class="pline">Ламинирование ресниц <i>включая окрашивание</i> <b>2 600 ₽</b></div>
+      <div class="pline">Педикюр smart <i>аппаратный, покрытие</i> <b>2 400 ₽</b></div>
+      <div class="pline">Комплекс «всё сразу» <i>маникюр + брови + ресницы</i> <b>5 400 ₽</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМА -->
+<section id="lead">
+  <div class="wrap">
+    <div class="lead reveal">
+      <div class="wrap-all">
+        <div>
+          <h2>Запишитесь <em>в два клика</em></h2>
+          <p>Напишите в WhatsApp или позвоните - подберём удобное время и ответим на вопросы.</p>
+        </div>
+        <div class="form">
+          <a class="btn" href="https://wa.me/70005550304?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E%20%D0%A1%D0%BE%D1%84%D0%B8%D1%8F.">Написать в WhatsApp</a>
+          <a class="btn ghost lead-ghost" href="tel:+70005550304">Позвонить</a>
+          <p style="font-size:14px;color:rgba(244,233,228,.68)">Работаем ежедневно с 9:00 до 21:00.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<footer id="contacts">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top">София<span>.</span></a>
+        <p style="margin-top:14px;max-width:32ch">Маникюр, брови и ресницы в Таганроге. Работаем ежедневно с 9:00 до 21:00.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+70005550304">+7 000 555-03-04</a></li>
+          <li>Таганрог, ул. Мирная, 8</li>
+          <li>Ежедневно 9:00-21:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="https://wa.me/70005550304">WhatsApp</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#prices">Цены</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Студия красоты «София». Тестовые данные для домашнего задания.</span>
+      <span>Маникюр, брови и ресницы в Таганроге</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // появление блоков при прокрутке
+  const io = new IntersectionObserver((es)=>es.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+  }),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
